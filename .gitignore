@@ -1,0 +1,17 @@
+# Sistema e IDEs
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Builds
+backend/target/
+frontend/node_modules/
+frontend/dist/
+recomendacao/.venv/
+__pycache__/
